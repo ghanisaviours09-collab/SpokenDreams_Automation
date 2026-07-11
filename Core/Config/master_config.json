@@ -1,0 +1,51 @@
+{
+  "system": {
+    "project_name": "Universal AI Automation",
+    "version": "1.0.0",
+    "developer": "Muhammad Imran",
+    "mode": "production",
+    "timezone": "Asia/Dubai",
+    "language": "en",
+    "auto_update": true
+  },
+
+  "ai": {
+    "default_provider": "OpenAI",
+    "fallback_provider": "Gemini",
+    "reasoning_model": "gpt-5.5",
+    "image_model": "gpt-image",
+    "video_model": "veo",
+    "voice_model": "elevenlabs"
+  },
+
+  "automation": {
+    "autopilot": true,
+    "duplicate_protection": true,
+    "history_enabled": true,
+    "retry_failed_jobs": true,
+    "parallel_jobs": 5
+  },
+
+  "youtube": {
+    "enabled": true,
+    "daily_upload": true,
+    "schedule": "21:00",
+    "auto_thumbnail": true,
+    "auto_metadata": true,
+    "auto_caption": true,
+    "check_duplicate_video": true,
+    "check_duplicate_title": true
+  },
+
+  "future_modules": {
+    "facebook": false,
+    "instagram": false,
+    "tiktok": false,
+    "pinterest": false,
+    "etsy": false,
+    "amazon": false,
+    "shopify": false,
+    "mobile_apps": false,
+    "websites": false
+  }
+}
