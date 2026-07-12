@@ -1,17 +1,23 @@
-from Core.loader import Loader
-from Core.manager import Manager
+"""
+SpokenDreams Automation
+Main Entry Point
+"""
+
+from AI.Agents.master_agent import MasterAgent
+
 
 def main():
-    print("=" * 60)
-    print("SpokenDreams AI Automation System")
-    print("Version 1.0")
-    print("=" * 60)
+    print("===================================")
+    print(" Starting SpokenDreams Automation")
+    print("===================================")
 
-    loader = Loader()
-    loader.load()
+    agent = MasterAgent()
+    agent.start()
 
-    manager = Manager(loader)
-    manager.start()
+    print("===================================")
+    print(" System Ready")
+    print("===================================")
+
 
 if __name__ == "__main__":
     main()
